@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<HBox spacing="20.0" style="-fx-background-color: white; -fx-padding: 20;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.PagamentosFuncionariosController">
+    <children>
+        <VBox minWidth="350.0" prefWidth="350.0" spacing="10.0">
+            <children>
+                <Label text="Realizar Pagamento">
+                    <font>
+                        <Font name="Segoe UI Bold" size="18.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets bottom="10.0" />
+                    </VBox.margin>
+                </Label>
+                <Label text="Selecione o Funcionário:" />
+                <ComboBox fx:id="comboFuncionarios" prefWidth="350.0" style="-fx-background-radius: 8;" />
+                <Label text="Salário Base (R$):" />
+                <TextField fx:id="txtSalarioBase" style="-fx-background-radius: 8;" />
+                <Label text="Bônus (R$):" />
+                <TextField fx:id="txtBonus" style="-fx-background-radius: 8;" text="0" />
+                <Label text="Descontos (R$):" />
+                <TextField fx:id="txtDescontos" style="-fx-background-radius: 8;" text="0" />
+                <Label text="Data do Pagamento:" />
+                <DatePicker fx:id="dpDataPagamento" prefWidth="350.0" style="-fx-background-radius: 8;" />
+                <Label fx:id="lblMensagem" />
+                <Button fx:id="btnSalvarPagamento" maxWidth="1.7976931348623157E308" onAction="#handleSalvarPagamento" style="-fx-background-color: #3f7bfa; -fx-background-radius: 8;" text="Salvar Pagamento" textFill="white">
+                    <font>
+                        <Font name="Segoe UI Bold" size="14.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </Button>
+            </children>
+        </VBox>
+        <VBox HBox.hgrow="ALWAYS">
+            <children>
+                <Label text="Histórico de Pagamentos">
+                    <font>
+                        <Font name="Segoe UI Bold" size="18.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets bottom="10.0" />
+                    </VBox.margin>
+                </Label>
+                <ListView fx:id="listaPagamentos" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                    <effect>
+                        <DropShadow height="20.0" offsetY="2.0" radius="9.5" spread="0.05" width="20.0">
+                            <color>
+                                <Color opacity="0.1" />
+                            </color>
+                        </DropShadow>
+                    </effect>
+                </ListView>
+            </children>
+        </VBox>
+    </children>
+</HBox>

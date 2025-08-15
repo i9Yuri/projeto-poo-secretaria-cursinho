@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "aluno": {
+      "login": "bruno.l",
+      "dataNascimento": "2006-05-15",
+      "endereco": "Rua das Flores, 123",
+      "curso": "Pré-Vestibular Intensivo",
+      "caminhoFoto": "",
+      "saldoDevedor": "250.00",
+      "performanceCadernos": {},
+      "nome": "Bruno Lima"
+    },
+    "valorPago": "600.00",
+    "dataPagamento": "2025-08-01"
+  },
+  {
+    "id": 2,
+    "aluno": {
+      "login": "mariana.a",
+      "dataNascimento": "2005-11-22",
+      "endereco": "Avenida Principal, 456",
+      "curso": "Turma Medicina",
+      "caminhoFoto": "",
+      "saldoDevedor": "0.00",
+      "performanceCadernos": {},
+      "nome": "Mariana Azevedo"
+    },
+    "valorPago": "850.00",
+    "dataPagamento": "2025-07-10"
+  },
+  {
+    "id": 3,
+    "aluno": {
+      "login": "yuri",
+      "dataNascimento": "2006-03-18",
+      "endereco": "Rua Passa Nada, Bairro do Embaço, 157",
+      "curso": "ADS",
+      "caminhoFoto": "",
+      "saldoDevedor": "0",
+      "performanceCadernos": {},
+      "avaliacoes": [
+        {
+          "nome": "Simulado - 14/08",
+          "data": "2025-08-14",
+          "notasDaAvaliacao": [
+            {
+              "materia": "Redação",
+              "valor": 960.0
+            },
+            {
+              "materia": "Linguagens",
+              "valor": 980.0
+            },
+            {
+              "materia": "Ciências Humanas",
+              "valor": 700.0
+            },
+            {
+              "materia": "Ciências da Natureza",
+              "valor": 700.0
+            },
+            {
+              "materia": "Matemática",
+              "valor": 860.0
+            }
+          ]
+        }
+      ],
+      "historico": [
+        {
+          "dataAlteracao": "2025-08-14",
+          "disciplina": "Redação",
+          "notaAntiga": 0.0,
+          "notaNova": 960.0,
+          "autorAlteracao": "ana"
+        },
+        {
+          "dataAlteracao": "2025-08-14",
+          "disciplina": "Linguagens",
+          "notaAntiga": 0.0,
+          "notaNova": 980.0,
+          "autorAlteracao": "pedro"
+        },
+        {
+          "dataAlteracao": "2025-08-14",
+          "disciplina": "Ciências Humanas",
+          "notaAntiga": 0.0,
+          "notaNova": 700.0,
+          "autorAlteracao": "sofia"
+        },
+        {
+          "dataAlteracao": "2025-08-14",
+          "disciplina": "Ciências da Natureza",
+          "notaAntiga": 0.0,
+          "notaNova": 700.0,
+          "autorAlteracao": "lucas"
+        },
+        {
+          "dataAlteracao": "2025-08-14",
+          "disciplina": "Matemática",
+          "notaAntiga": 0.0,
+          "notaNova": 860.0,
+          "autorAlteracao": "carlos"
+        },
+        {
+          "dataAlteracao": "2025-08-15",
+          "disciplina": "Ciências da Natureza",
+          "notaAntiga": 0.0,
+          "notaNova": 680.0,
+          "autorAlteracao": "lucas"
+        }
+      ],
+      "nome": "Yúri Barbosa"
+    },
+    "valorPago": "600",
+    "dataPagamento": "2025-08-15"
+  }
+]

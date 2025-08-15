@@ -1,0 +1,52 @@
+[
+  {
+    "login": "diretor",
+    "senha": "123",
+    "cargo": "DIRETOR"
+  },
+  {
+    "login": "secretaria",
+    "senha": "123",
+    "cargo": "SECRETARIA"
+  },
+  {
+    "login": "bruno",
+    "senha": "aluno123",
+    "cargo": "ALUNO"
+  },
+  {
+    "login": "mariana.a",
+    "senha": "aluno123",
+    "cargo": "ALUNO"
+  },
+  {
+    "login": "yuri",
+    "senha": "123",
+    "cargo": "ALUNO"
+  },
+  {
+    "login": "carlos",
+    "senha": "123",
+    "cargo": "PROFESSOR"
+  },
+  {
+    "login": "ana",
+    "senha": "123",
+    "cargo": "PROFESSOR"
+  },
+  {
+    "login": "pedro",
+    "senha": "123",
+    "cargo": "PROFESSOR"
+  },
+  {
+    "login": "sofia",
+    "senha": "123",
+    "cargo": "PROFESSOR"
+  },
+  {
+    "login": "lucas",
+    "senha": "123",
+    "cargo": "PROFESSOR"
+  }
+]

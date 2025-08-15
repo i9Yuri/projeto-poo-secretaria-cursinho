@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "funcionario": {
+      "id": 1,
+      "login": "carlos.m",
+      "especialidade": "Matemática",
+      "horariosAula": "Manhã (08h-12h)",
+      "contato": "carlos.m@email.com",
+      "caminhoFoto": "",
+      "nome": "Dr. Carlos Monteiro"
+    },
+    "salarioBase": "3500.00",
+    "bonus": "0.00",
+    "descontos": "150.00",
+    "dataPagamento": "2025-08-05"
+  },
+  {
+    "id": 2,
+    "funcionario": {
+      "id": 2,
+      "login": "ana.s",
+      "especialidade": "Redação",
+      "horariosAula": "Tarde (14h-18h)",
+      "contato": "ana.s@email.com",
+      "caminhoFoto": "",
+      "nome": "Dra. Ana Souza"
+    },
+    "salarioBase": "3200.00",
+    "bonus": "300.00",
+    "descontos": "120.00",
+    "dataPagamento": "2025-08-05"
+  }
+]

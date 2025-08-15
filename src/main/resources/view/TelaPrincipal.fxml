@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="mainBorderPane" style="-fx-background-color: #f0f2f5;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.TelaPrincipalController">
+    <top>
+        <HBox alignment="CENTER_LEFT" prefHeight="45.0" style="-fx-background-color: #f0f2f5;" BorderPane.alignment="CENTER">
+            <children>
+                <Button fx:id="btnVoltar" alignment="CENTER" graphicTextGap="5.0" onAction="#handleVoltar" style="-fx-background-color: transparent; -fx-text-fill: #3f7bfa;" text="Voltar" visible="false">
+                    <font>
+                        <Font name="Segoe UI Bold" size="14.0" />
+                    </font>
+                    <graphic>
+                        <SVGPath content="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z" fill="#3f7bfa" />
+                    </graphic>
+                </Button>
+            </children>
+            <padding>
+                <Insets left="15.0" />
+            </padding>
+        </HBox>
+    </top>
+    <center>
+        <StackPane fx:id="contentPane" BorderPane.alignment="CENTER">
+            <children>
+                <VBox alignment="TOP_CENTER" maxHeight="580.0" maxWidth="400.0" spacing="15.0" style="-fx-background-color: #ffffff; -fx-background-radius: 12;">
+                    <effect>
+                        <DropShadow height="20.0" offsetY="2.0" radius="9.5" width="20.0">
+                            <color>
+                                <Color opacity="0.1" />
+                            </color>
+                        </DropShadow>
+                    </effect>
+                    <children>
+                        <HBox alignment="CENTER_LEFT" prefHeight="60.0" style="-fx-background-color: #3f7bfa; -fx-background-radius: 12 12 0 0;" VBox.vgrow="NEVER">
+                            <children>
+                                <SVGPath content="M3,13H5V21H3V13M9,4H11V21H9V4M15,9H17V21H15V9" fill="white" scaleX="1.2" scaleY="1.2" />
+                                <Label text="DASHBOARD" textFill="white">
+                                    <font>
+                                        <Font name="Segoe UI Bold" size="18.0" />
+                                    </font>
+                                    <HBox.margin>
+                                        <Insets left="15.0" />
+                                    </HBox.margin>
+                                </Label>
+                            </children>
+                            <padding>
+                                <Insets left="25.0" />
+                            </padding>
+                        </HBox>
+                        <Label fx:id="lblTituloCargo" text="Diretor" VBox.vgrow="NEVER">
+                            <font>
+                                <Font name="Segoe UI Bold" size="28.0" />
+                            </font>
+                            <VBox.margin>
+                                <Insets top="10.0" />
+                            </VBox.margin>
+                        </Label>
+                        <VBox fx:id="menuContainer" alignment="TOP_CENTER" spacing="10.0" VBox.vgrow="ALWAYS">
+                            <children>
+                                <Button fx:id="btnGerenciarAlunos" alignment="BASELINE_LEFT" graphicTextGap="15.0" maxWidth="1.7976931348623157E308" onAction="#handleGerenciarAlunos" style="-fx-background-color: #ffffff; -fx-border-color: #e0e0e0; -fx-background-radius: 8; -fx-border-radius: 8;" text="Gerenciar alunos">
+                                    <font>
+                                        <Font name="Segoe UI Semibold" size="14.0" />
+                                    </font>
+                                    <graphic>
+                                        <SVGPath content="M12,5.5A3.5,3.5 0 0,1 15.5,9A3.5,3.5 0 0,1 12,12.5A3.5,3.5 0 0,1 8.5,9A3.5,3.5 0 0,1 12,5.5M5,8C5.56,8 6.08,8.15 6.53,8.42C6.41,8.68 6.32,8.96 6.27,9.26C5.81,9.08 5.32,9 4.81,9C4,9 3.26,9.21 2.64,9.57C2.92,11.23 4.33,12.5 6,12.5C6.2,12.5 6.39,12.47 6.58,12.43C6.95,13.15 7.46,13.78 8.08,14.28C7,15.15 5.54,15.75 4,15.75C1,15.75 1,13 1,13C1,13 2.5,12 5,10.5C5,10.5 5,9.75 5,8M12,14.5C14.33,14.5 18,15.67 18,16.5V18H6V16.5C6,15.67 9.67,14.5 12,14.5M19,8C19.56,8 20.08,8.15 20.53,8.42C20.41,8.68 20.32,8.96 20.27,9.26C19.81,9.08 19.32,9 18.81,9C18,9 17.26,9.21 16.64,9.57C16.92,11.23 18.33,12.5 20,12.5C20.2,12.5 20.39,12.47 20.58,12.43C20.95,13.15 21.46,13.78 22.08,14.28C21,15.15 19.54,15.75 18,15.75C15,15.75 15,13 15,13C15,13 16.5,12 19,10.5C19,10.5 19,9.75 19,8" />
+                                    </graphic>
+                                </Button>
+                                <Button fx:id="btnGerenciarProfessores" alignment="BASELINE_LEFT" graphicTextGap="15.0" maxWidth="1.7976931348623157E308" onAction="#handleGerenciarProfessores" style="-fx-background-color: #ffffff; -fx-border-color: #e0e0e0; -fx-background-radius: 8; -fx-border-radius: 8;" text="Gerenciar professores">
+                                    <font>
+                                        <Font name="Segoe UI Semibold" size="14.0" />
+                                    </font>
+                                    <graphic>
+                                        <SVGPath content="M12,3L1,9L12,15L23,9L12,3M5,10.2L12,14.4L19,10.2L12,6L5,10.2M5,13.45V17.55L12,21.75L19,17.55V13.45L12,17.65L5,13.45Z" />
+                                    </graphic>
+                                </Button>
+                                <Button fx:id="btnFinanceiro" alignment="BASELINE_LEFT" graphicTextGap="15.0" maxWidth="1.7976931348623157E308" onAction="#handleFinanceiro" style="-fx-background-color: #ffffff; -fx-border-color: #e0e0e0; -fx-background-radius: 8; -fx-border-radius: 8;" text="Financeiro">
+                                    <font>
+                                        <Font name="Segoe UI Semibold" size="14.0" />
+                                    </font>
+                                    <graphic>
+                                        <SVGPath content="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M10,17V15H14V17M16,13A2,2 0 0,1 18,15A2,2 0 0,1 16,17A2,2 0 0,1 14,15A2,2 0 0,1 16,13M8,13A2,2 0 0,1 10,15A2,2 0 0,1 8,17A2,2 0 0,1 6,15A2,2 0 0,1 8,13M12,7A2,2 0 0,1 14,9A2,2 0 0,1 12,11A2,2 0 0,1 10,9A2,2 0 0,1 12,7Z" fill="#333" />
+                                    </graphic>
+                                </Button>
+                                <Button fx:id="btnLancarNotas" alignment="BASELINE_LEFT" graphicTextGap="15.0" maxWidth="1.7976931348623157E308" onAction="#handleLancarNotas" style="-fx-background-color: #ffffff; -fx-border-color: #e0e0e0; -fx-background-radius: 8; -fx-border-radius: 8;" text="Lançar notas">
+                                    <font>
+                                        <Font name="Segoe UI Semibold" size="14.0" />
+                                    </font>
+                                    <graphic>
+                                        <SVGPath content="M20.71,7.04C21.1,6.65 21.1,6 20.71,5.63L18.37,3.29C18,2.9 17.35,2.9 16.96,3.29L15.13,5.12L18.88,8.87M3,17.25V21H6.75L17.81,9.94L14.06,6.19L3,17.25Z" />
+                                    </graphic>
+                                </Button>
+                                <Button fx:id="btnRelatorioFinanceiro" alignment="BASELINE_LEFT" graphicTextGap="15.0" maxWidth="1.7976931348623157E308" onAction="#handleRelatorioFinanceiro" style="-fx-background-color: #ffffff; -fx-border-color: #e0e0e0; -fx-background-radius: 8; -fx-border-radius: 8;" text="Relatório financeiro">
+                                    <font>
+                                        <Font name="Segoe UI Semibold" size="14.0" />
+                                    </font>
+                                    <graphic>
+                                        <SVGPath content="M3,3H21V21H3V3M5,5V8H8V5H5M10,5V13H13V5H10M15,5V10H18V5H15M5,10V19H8V10H5M10,15V19H18V15H10Z" fill="#333" />
+                                    </graphic>
+                                </Button>
+                                <Button fx:id="btnMeuDesempenho" alignment="BASELINE_LEFT" graphicTextGap="15.0" maxWidth="1.7976931348623157E308" onAction="#handleMeuDesempenho" style="-fx-background-color: #ffffff; -fx-border-color: #e0e0e0; -fx-background-radius: 8; -fx-border-radius: 8;" text="Meu Desempenho">
+                                    <font>
+                                        <Font name="Segoe UI Semibold" size="14.0" />
+                                    </font>
+                                    <graphic>
+                                        <SVGPath content="M9,5V9.5H14.5V5M16,13.5V18H21.5V13.5M2.5,11.5V16H8V11.5M4,13H6.5V14.5H4M11,1.5V6H16.5V1.5M12.5,3H15V4.5H12.5M18,9.5V11.5H21.5V9.5M4.5,2V8H2.5V2M6,3.5H4.5V6.5H6Z" />
+                                    </graphic>
+                                </Button>
+                            </children>
+                            <padding>
+                                <Insets left="20.0" right="20.0" />
+                            </padding>
+                        </VBox>
+                        <Button fx:id="btnLogout" maxWidth="1.7976931348623157E308" onAction="#handleLogout" style="-fx-background-color: #3f7bfa; -fx-background-radius: 8;" text="Logout" textFill="white">
+                            <font>
+                                <Font name="Segoe UI Bold" size="14.0" />
+                            </font>
+                            <VBox.margin>
+                                <Insets bottom="20.0" left="20.0" right="20.0" />
+                            </VBox.margin>
+                        </Button>
+                    </children>
+                </VBox>
+            </children>
+        </StackPane>
+    </center>
+</BorderPane>

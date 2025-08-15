@@ -1,0 +1,161 @@
+[
+  {
+    "login": "bruno.l",
+    "dataNascimento": "2006-05-15",
+    "endereco": "Rua das Flores, 123",
+    "curso": "Pré-Vestibular Intensivo",
+    "caminhoFoto": "",
+    "saldoDevedor": "250.00",
+    "performanceCadernos": {},
+    "avaliacoes": [],
+    "historico": [
+      {
+        "dataAlteracao": "2025-08-11",
+        "disciplina": "Matemática",
+        "notaAntiga": 800.0,
+        "notaNova": 810.0,
+        "autorAlteracao": "diretor"
+      },
+      {
+        "dataAlteracao": "2025-08-14",
+        "disciplina": "Matemática",
+        "notaAntiga": 0.0,
+        "notaNova": 950.0,
+        "autorAlteracao": "carlos"
+      },
+      {
+        "dataAlteracao": "2025-08-14",
+        "disciplina": "Matemática",
+        "notaAntiga": 950.0,
+        "notaNova": 980.0,
+        "autorAlteracao": "carlos"
+      }
+    ],
+    "nome": "Bruno Lima"
+  },
+  {
+    "login": "mariana.a",
+    "dataNascimento": "2005-11-22",
+    "endereco": "Avenida Principal, 456",
+    "curso": "Turma Medicina",
+    "caminhoFoto": "",
+    "saldoDevedor": "0.00",
+    "performanceCadernos": {},
+    "avaliacoes": [
+      {
+        "nome": "Simulado - 14/08",
+        "data": "2025-08-14",
+        "notasDaAvaliacao": [
+          {
+            "materia": "Matemática",
+            "valor": 800.0
+          }
+        ]
+      }
+    ],
+    "historico": [
+      {
+        "dataAlteracao": "2025-08-14",
+        "disciplina": "Matemática",
+        "notaAntiga": 0.0,
+        "notaNova": 750.0,
+        "autorAlteracao": "carlos"
+      },
+      {
+        "dataAlteracao": "2025-08-14",
+        "disciplina": "Matemática",
+        "notaAntiga": 750.0,
+        "notaNova": 800.0,
+        "autorAlteracao": "carlos"
+      }
+    ],
+    "nome": "Mariana Azevedo"
+  },
+  {
+    "login": "yuri",
+    "dataNascimento": "2006-03-18",
+    "endereco": "Rua Passa Nada, Bairro do Embaço, 157",
+    "curso": "ADS",
+    "caminhoFoto": "",
+    "saldoDevedor": "0",
+    "performanceCadernos": {},
+    "avaliacoes": [
+      {
+        "nome": "Simulado - 14/08",
+        "data": "2025-08-14",
+        "notasDaAvaliacao": [
+          {
+            "materia": "Redação",
+            "valor": 960.0
+          },
+          {
+            "materia": "Linguagens",
+            "valor": 980.0
+          },
+          {
+            "materia": "Ciências Humanas",
+            "valor": 700.0
+          },
+          {
+            "materia": "Ciências da Natureza",
+            "valor": 700.0
+          },
+          {
+            "materia": "Matemática",
+            "valor": 860.0
+          }
+        ]
+      },
+      {
+        "nome": "Simulado - 15/08",
+        "data": "2025-08-15",
+        "notasDaAvaliacao": []
+      }
+    ],
+    "historico": [
+      {
+        "dataAlteracao": "2025-08-14",
+        "disciplina": "Redação",
+        "notaAntiga": 0.0,
+        "notaNova": 960.0,
+        "autorAlteracao": "ana"
+      },
+      {
+        "dataAlteracao": "2025-08-14",
+        "disciplina": "Linguagens",
+        "notaAntiga": 0.0,
+        "notaNova": 980.0,
+        "autorAlteracao": "pedro"
+      },
+      {
+        "dataAlteracao": "2025-08-14",
+        "disciplina": "Ciências Humanas",
+        "notaAntiga": 0.0,
+        "notaNova": 700.0,
+        "autorAlteracao": "sofia"
+      },
+      {
+        "dataAlteracao": "2025-08-14",
+        "disciplina": "Ciências da Natureza",
+        "notaAntiga": 0.0,
+        "notaNova": 700.0,
+        "autorAlteracao": "lucas"
+      },
+      {
+        "dataAlteracao": "2025-08-14",
+        "disciplina": "Matemática",
+        "notaAntiga": 0.0,
+        "notaNova": 860.0,
+        "autorAlteracao": "carlos"
+      },
+      {
+        "dataAlteracao": "2025-08-15",
+        "disciplina": "Ciências da Natureza",
+        "notaAntiga": 0.0,
+        "notaNova": 680.0,
+        "autorAlteracao": "lucas"
+      }
+    ],
+    "nome": "Yúri Barbosa"
+  }
+]

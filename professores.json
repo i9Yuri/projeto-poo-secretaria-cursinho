@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "login": "carlos",
+    "especialidade": "Matemática",
+    "horariosAula": "Manhã",
+    "contato": "carlos@email.com",
+    "caminhoFoto": "",
+    "nome": "Carlos Mendes"
+  },
+  {
+    "id": 2,
+    "login": "ana",
+    "especialidade": "Redação",
+    "horariosAula": "Tarde",
+    "contato": "ana@email.com",
+    "caminhoFoto": "",
+    "nome": "Ana Souza"
+  },
+  {
+    "id": 3,
+    "login": "pedro",
+    "especialidade": "Linguagens",
+    "horariosAula": "Manhã",
+    "contato": "pedro@email.com",
+    "caminhoFoto": "",
+    "nome": "Pedro Costa"
+  },
+  {
+    "id": 4,
+    "login": "sofia",
+    "especialidade": "Ciências Humanas",
+    "horariosAula": "Tarde",
+    "contato": "sofia@email.com",
+    "caminhoFoto": "",
+    "nome": "Sofia Oliveira"
+  },
+  {
+    "id": 5,
+    "login": "lucas",
+    "especialidade": "Ciências da Natureza",
+    "horariosAula": "Noite",
+    "contato": "lucas@email.com",
+    "caminhoFoto": "",
+    "nome": "Lucas Ferreira"
+  }
+]

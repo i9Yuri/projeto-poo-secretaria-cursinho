@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<HBox spacing="20.0" style="-fx-background-color: white; -fx-padding: 20;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.RegistrarGastosController">
+    <children>
+        <VBox minWidth="350.0" prefWidth="350.0" spacing="10.0">
+            <children>
+                <Label fx:id="lblTituloFormulario" text="Registrar Novo Gasto">
+                    <font>
+                        <Font name="Segoe UI Bold" size="18.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets bottom="10.0" />
+                    </VBox.margin>
+                </Label>
+                <Label text="Descrição:" />
+                <TextField fx:id="txtDescricao" style="-fx-background-radius: 8;" />
+                <Label text="Categoria:" />
+                <ComboBox fx:id="comboCategoria" prefWidth="350.0" promptText="Selecione uma categoria" style="-fx-background-radius: 8;" />
+                <Label text="Valor (R$):" />
+                <TextField fx:id="txtValor" style="-fx-background-radius: 8;" />
+                <Label text="Data do Gasto:" />
+                <DatePicker fx:id="dpDataGasto" prefWidth="350.0" style="-fx-background-radius: 8;" />
+                <Label fx:id="lblMensagem" textFill="RED" />
+                <VBox spacing="10.0" VBox.vgrow="ALWAYS">
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                    <children>
+                        <Button fx:id="btnSalvarGasto" maxWidth="1.7976931348623157E308" onAction="#handleSalvarGasto" style="-fx-background-color: #3f7bfa; -fx-background-radius: 8;" text="Salvar Gasto" textFill="white">
+                            <font>
+                                <Font name="Segoe UI Bold" size="14.0" />
+                            </font>
+                        </Button>
+                        <HBox spacing="10.0">
+                            <children>
+                                <Button fx:id="btnExcluir" onAction="#handleExcluirGasto" style="-fx-background-color: #e0e0e0; -fx-background-radius: 8;" text="Excluir" HBox.hgrow="ALWAYS" maxWidth="Infinity" />
+                                <Button fx:id="btnLimpar" onAction="#handleLimparCampos" style="-fx-background-color: #e0e0e0; -fx-background-radius: 8;" text="Limpar" HBox.hgrow="ALWAYS" maxWidth="Infinity" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+        <VBox HBox.hgrow="ALWAYS">
+            <children>
+                <Label text="Histórico de Gastos">
+                    <font>
+                        <Font name="Segoe UI Bold" size="18.0" />
+                    </font>
+                    <VBox.margin>
+                        <Insets bottom="10.0" />
+                    </VBox.margin>
+                </Label>
+                <ListView fx:id="listaGastos" style="-fx-background-color: transparent;" VBox.vgrow="ALWAYS">
+                    <effect>
+                        <DropShadow height="20.0" offsetY="2.0" radius="9.5" spread="0.05" width="20.0">
+                            <color>
+                                <Color opacity="0.1" />
+                            </color>
+                        </DropShadow>
+                    </effect>
+                </ListView>
+            </children>
+        </VBox>
+    </children>
+</HBox>
